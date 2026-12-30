@@ -60,4 +60,5 @@ func call(URLs []string) {
 	}
 
 	file.Close()
+	fmt.Printf("Output saved to: %s\n", file_name)
 }
