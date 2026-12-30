@@ -11,7 +11,14 @@ import (
 func call(URLs []string) {
 	//client := &http.Client{}
 
-	const file_name = "results.txt"
+	var file_name string
+	fmt.Println("Type file name (Default: results.txt): ")
+	fmt.Scanln(&file_name)
+
+	if file_name == "" {
+		file_name = "results.txt"
+	}
+
 	file, file_err := os.Create(file_name)
 	if file_err != nil {
 		fmt.Printf(

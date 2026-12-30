@@ -5,7 +5,7 @@ It sends HTTP requests to a list of URLs and records whether each website respon
 - Display HTTP status codes and response times
 - Configure request timeouts
 - Retry selected failed requests (no)
-- Save check results to a CSV or text report (no input)
+- Save check results to a CSV or text report (with input)
 
 
 Sources: [golang projects ideas for beginners](https://www.geeksforgeeks.org/blogs/golang-projects-ideas-for-beginners/)

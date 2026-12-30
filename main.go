@@ -14,7 +14,8 @@ func main() {
 	// fmt.Printf(
 	// 	"%s Took: %d\n", "", time.Since(now))
 
-	// const file_name = "results.txt"
+	// var file_name string
+	// fmt.Scan(&file_name)
 	// file, _ := os.Create(file_name)
 
 	// file.WriteString("")
