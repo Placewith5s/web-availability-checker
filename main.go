@@ -1,11 +1,11 @@
 package main
 
-// import (
-// 	"fmt"
-// 	"net/http"
-// 	"os"
-// 	"time"
-// )
+import (
+	"fmt"
+	// 	"net/http"
+	// 	"os"
+	// 	"time"
+)
 
 func main() {
 	// client := &http.Client{Timeout: 10}
@@ -20,7 +20,8 @@ func main() {
 
 	// file.WriteString("")
 	// file.Close()
-
-	var URLs = []string{"https://github.com/", "https://google.com/", "https://example.com/"}
-	call(URLs)
+	const urls_to_input = 3
+	fmt.Printf(
+		"URLs to input: %d\n", urls_to_input)
+	call(urls_to_input)
 }

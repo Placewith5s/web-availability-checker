@@ -5,11 +5,33 @@ import (
 	"fmt"
 	"net/http"
 	"os"
+	"strings"
 	"time"
 )
 
-func call(URLs []string) {
+func call(urls_to_input int) {
+	if urls_to_input > 5 {
+		fmt.Println(errors.New("Max URLs to input supported: 5"))
+		return
+	}
+
 	//client := &http.Client{}
+	var URLs = []string{}
+
+	for i := 0; i < urls_to_input; i++ {
+		var url string
+		fmt.Println("Type a valid url (omit https://): ")
+		url = strings.ToLower(url)
+		fmt.Scanln(&url)
+
+		if url == "" {
+			fmt.Println("Skipped a URL input")
+			continue
+		}
+
+		URLs = append(
+			URLs, fmt.Sprintf("https://%s", url))
+	}
 
 	var file_name string
 	fmt.Println("Type file name (Default: results.txt): ")
